@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy New Year, Himangi ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{--gold:#ffd36e;--lav:#e5c8ff;--pink:#ffc2e4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#10052f;color:#fff;font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% 42%,#55218e 0,#351065 34%,#1c0845 66%,#0b0622 100%)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;opacity:.28;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#cfa9ff 1px,transparent 1.5px);background-size:83px 83px,127px 127px;background-position:0 0,40px 50px;animation:sky 45s linear infinite}
+@keyframes sky{to{background-position:300px 500px,-200px 350px}}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0}
+#celebrationLayer{position:fixed;inset:0;z-index:5;overflow:hidden;pointer-events:none}
+.rocket{position:absolute;bottom:-55px;width:5px;height:27px;border-radius:50% 50% 3px 3px;background:linear-gradient(#fff,#ffe4a0 35%,#ff8a36);box-shadow:0 0 9px 3px #ffb45d,0 0 22px 7px #ff8b3d88;animation:rocketUp var(--dur,2.4s) cubic-bezier(.2,.7,.25,1) forwards}
+.rocket:before{content:"";position:absolute;left:-4px;bottom:-12px;width:13px;height:25px;background:linear-gradient(0deg,transparent,#ff7a2c 45%,#fff3a1);filter:blur(3px);border-radius:50%;opacity:.95}
+.rocket:after{content:"";position:absolute;left:-2px;top:-7px;width:9px;height:9px;border-radius:50%;background:#fff8d7;box-shadow:0 0 12px 5px #fff0b1}
+@keyframes rocketUp{0%{transform:translate(0,0) rotate(var(--tilt,-5deg)) scale(.7);opacity:0}10%{opacity:1}76%{opacity:1}100%{transform:translate(var(--dx,30px),var(--dy,-75vh)) rotate(var(--tilt,-5deg)) scale(1.1);opacity:0}}
+.burst{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--c,#ffd36e);box-shadow:0 0 18px 7px var(--c,#ffd36e);animation:burst .7s ease-out forwards}
+.spark-particle{position:absolute;left:var(--x);top:var(--y);width:var(--size,5px);height:var(--size,5px);border-radius:50%;background:var(--c,#ffd36e);box-shadow:0 0 9px 3px var(--c,#ffd36e),0 0 20px 5px var(--c,#ffd36e);animation:particleFly var(--life,1.7s) cubic-bezier(.12,.62,.25,1) forwards}
+.spark-particle.streak{width:3px;height:var(--size,14px);border-radius:99px;transform-origin:center;box-shadow:0 0 8px 2px var(--c,#ffd36e)}
+@keyframes particleFly{0%{transform:translate(0,0) scale(1);opacity:1}75%{opacity:1}100%{transform:translate(var(--tx),var(--ty)) scale(.12);opacity:0}}
+@keyframes burst{0%{transform:scale(.2);opacity:1}100%{transform:scale(5);opacity:0}}
+.lantern{position:absolute;bottom:-100px;width:34px;height:46px;border-radius:48% 48% 35% 35%;background:linear-gradient(#ffe9a5,#ff9e54);box-shadow:0 0 25px 9px #ffbd6755;animation:lanternRise var(--dur,11s) linear forwards}
+.lantern:before{content:"";position:absolute;left:7px;right:7px;bottom:5px;height:12px;border-radius:50%;background:#fff1b8;box-shadow:0 0 12px #fff0a0}
+@keyframes lanternRise{0%{transform:translate(0,0) rotate(-4deg);opacity:0}12%{opacity:.9}80%{opacity:.85}100%{transform:translate(var(--dx,35px),-115vh) rotate(8deg);opacity:0}}
+.cheers{position:fixed;left:50%;top:50%;z-index:8;transform:translate(-50%,-50%) scale(.5);font-size:clamp(55px,14vw,110px);opacity:0;filter:drop-shadow(0 0 24px #ffcf75);animation:cheersPop 1.8s ease-out forwards;pointer-events:none}
+@keyframes cheersPop{0%{opacity:0;transform:translate(-50%,-50%) scale(.35) rotate(-12deg)}25%{opacity:1;transform:translate(-50%,-50%) scale(1.2) rotate(5deg)}55%{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(0)}100%{opacity:0;transform:translate(-50%,-58%) scale(1.1)}}
+
+main{position:relative;z-index:1}.page{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:45px 18px;text-align:center}
+.wrap{width:min(680px,100%)}.tiny{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#d8baff}
+h1,h2{font-family:'Playfair Display',serif;font-weight:500}h1{font-size:clamp(42px,9vw,76px);line-height:1.08;margin:18px 0 12px}h2{font-size:clamp(27px,6vw,43px);line-height:1.2;margin:12px 0 20px}
+.gold{color:var(--gold);font-style:italic}.sub{max-width:510px;margin:0 auto;color:#dfd1f0;font-size:14px;line-height:1.9}
+button{border:0;border-radius:999px;padding:14px 25px;margin-top:25px;background:linear-gradient(110deg,#ffe18c,#f6b95e);color:#32104e;font-weight:700;letter-spacing:.3px;box-shadow:0 8px 32px #ffc85a55;cursor:pointer;transition:.25s}button:hover{transform:translateY(-3px);box-shadow:0 12px 40px #ffc85a88}
+.spark{font-size:46px;margin:22px auto;filter:drop-shadow(0 0 18px #e7baff);animation:float 4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-10px) rotate(7deg)}}
+.panel{padding:clamp(24px,6vw,48px);border:1px solid #d8b5ff55;border-radius:22px;background:linear-gradient(145deg,#ffffff14,#ffffff06);box-shadow:0 20px 80px #08001866;backdrop-filter:blur(12px)}
+.note{text-align:left;color:#eee1fa;font:16px/2 'Playfair Display',serif}.note p{margin:0 0 15px}.sign{font:italic 24px 'Playfair Display',serif;color:var(--gold);text-align:right;margin-top:20px}
+#letter,#toast,#photo,#ending{display:none;opacity:0;transition:opacity 1s}.visible{display:flex!important;opacity:1!important}
+.champagne{font-size:68px;filter:drop-shadow(0 0 18px #ffc96c);margin:12px}
+.photo-frame{width:min(350px,80vw);margin:28px auto 10px;padding:12px 12px 42px;background:#fff9f1;box-shadow:0 18px 50px #08001899;transform:rotate(-2deg);color:#48235d}
+.photo-frame img{width:100%;height:350px;object-fit:cover;display:block}.photo-frame figcaption{font:italic 20px 'Playfair Display',serif;padding-top:13px}
+.thumbs{display:flex;justify-content:center;gap:12px;margin:22px auto;flex-wrap:wrap}.thumb{width:75px;height:75px;border:2px solid #fff9;border-radius:10px;overflow:hidden;opacity:.65;cursor:pointer}.thumb.active{opacity:1;border-color:var(--gold);transform:translateY(-4px)}.thumb img{width:100%;height:100%;object-fit:cover}
+.year{font:clamp(90px,22vw,170px)/.9 'Playfair Display',serif;color:transparent;-webkit-text-stroke:1px #ffda83;text-shadow:0 0 45px #e5aaff55;margin:25px 0}
+.footer{font-size:10px;letter-spacing:2px;color:#c4a9df;margin-top:35px}.down{margin-top:32px;color:#bda5d5;font-size:10px;letter-spacing:2px}
+.heart{position:fixed;z-index:4;pointer-events:none;bottom:-30px;animation:rise 4.5s linear forwards;color:#ffd0ec;text-shadow:0 0 12px #ff8ad5}@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:520px){.note{font-size:15px}.photo-frame img{height:300px}}
+</style></head>
+<body><canvas id="stars"></canvas><div id="celebrationLayer"></div><main>
+<section class="page" id="home"><div class="wrap">
+<div class="tiny">a little surprise, made just for you</div><div class="spark">✦</div>
+<h1>Happy New Year,<br><span class="gold">Himangi ♡</span></h1>
+<p class="sub">Some people make the world feel a little softer, brighter and more beautiful. This little corner of the universe is for you.</p>
+<button onclick="show('letter')">Open your surprise ✨</button><div class="down">MADE WITH LOVE · 2027</div>
+</div></section>
+<section class="page" id="letter"><div class="wrap panel">
+<div class="tiny">a note from my heart</div><h2>Dear <span class="gold">Himangi</span>,</h2>
+<div class="note">
+<p>I wanted to begin this year by reminding you how special you are to me. You have this beautiful way of making even the simplest moments feel memorable, and I hope you never stop seeing the magic in yourself.</p>
+<p>I can't promise that every day will be perfect, but I can promise to keep showing up with honesty, patience and care. I want to celebrate your little wins, listen when things get heavy, and remind you that you never have to make yourself smaller to be loved.</p>
+<p>May 2027 bring you the kind of happiness that stays, dreams that come true, peace in your heart and countless reasons to smile. And I hope I get to be part of many of those beautiful moments.</p>
+<p>Here's to more laughter, more memories, and a year that treats you as wonderfully as you deserve. ❤️</p>
+</div><div class="sign">With all my affection ♡</div><button onclick="show('toast')">A toast to you 🥂</button>
+</div></section>
+<section class="page" id="toast"><div class="wrap">
+<div class="tiny">a wish for the year ahead</div><div class="champagne">🥂</div><h2>My first toast of <span class="gold">2027</span></h2>
+<p class="sub">Raise a glass… here's to you, Himangi!</p>
+<p class="sub">To your happiness, your courage, your beautiful dreams — and to all the little moments that will become your favourite memories.</p>
+<button onclick="cheersAndLanterns();show('photo')">Cheers to us 🥂</button>
+</div></section>
+<section class="page" id="photo"><div class="wrap">
+<div class="tiny">a little gallery of you</div><h2>Somewhere in my <span class="gold">favourite moments</span></h2>
+<figure class="photo-frame"><img id="mainPhoto" src="assets/himangi-1.jpg" alt="Himangi"><figcaption>Simply, beautifully you ♡</figcaption></figure>
+<div class="thumbs"><div class="thumb active" onclick="pick(0,this)"><img src="assets/himangi-1.jpg" alt=""></div><div class="thumb" onclick="pick(1,this)"><img src="assets/himangi-2.jpg" alt=""></div><div class="thumb" onclick="pick(2,this)"><img src="assets/himangi-3.jpg" alt=""></div></div>
+<p class="sub">Three little snapshots, one lovely person. I hope these pictures always bring you a smile.</p>
+<button onclick="show('ending')">One last thing… ♡</button>
+</div></section>
+<section class="page" id="ending"><div class="wrap">
+<div class="tiny">to new beginnings and beautiful days</div><div class="year">2027</div>
+<h2>You are my favourite kind of <span class="gold">plot twist.</span></h2>
+<p class="sub">Happy New Year, Himangi. May this year be gentle with your heart and generous with your dreams. Keep shining, okay? ❤️</p>
+<button onclick="grandFinale()">Launch the wishes 🚀</button><div class="footer">THIS LITTLE UNIVERSE WAS MADE JUST FOR YOU ♡</div>
+</div></section>
+</main>
+<script>
+const canvas=document.querySelector('#stars'),ctx=canvas.getContext('2d');let W,H,stars=[];
+function resize(){W=canvas.width=innerWidth;H=canvas.height=innerHeight;stars=Array.from({length:Math.floor(W*H/4500)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.4+.2,a:Math.random()*6.28,s:.01+Math.random()*.025}))}
+addEventListener('resize',resize);resize();
+(function draw(){ctx.clearRect(0,0,W,H);stars.forEach(s=>{s.a+=s.s;ctx.globalAlpha=.25+.7*(.5+.5*Math.sin(s.a));ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,7);ctx.fill()});ctx.globalAlpha=1;requestAnimationFrame(draw)})();
+function show(id){document.querySelectorAll('.page').forEach(p=>{if(p.id!==id&&p.id!=='home')p.style.display='none'});let el=document.getElementById(id);el.classList.add('visible');el.scrollIntoView({behavior:'smooth'});hearts(22)}
+function pick(n,el){document.getElementById('mainPhoto').src='assets/himangi-'+(n+1)+'.jpg';document.querySelectorAll('.thumb').forEach(t=>t.classList.remove('active'));el.classList.add('active')}
+function hearts(n){for(let i=0;i<n;i++){let e=document.createElement('i');e.className='heart';e.textContent=['♡','✦','♥'][i%3];e.style.left=Math.random()*100+'vw';e.style.fontSize=(14+Math.random()*20)+'px';e.style.animationDuration=(3+Math.random()*3)+'s';document.body.append(e);setTimeout(()=>e.remove(),6500)}}
+function celebrate(){hearts(90);document.querySelector('#ending h2').textContent='May every beautiful wish find its way to you. ♡'}
+const layer=document.getElementById('celebrationLayer');
+function explode(x,y){
+ const palette=['#fff7d1','#ffd36e','#ff9d4d','#ffc2e4','#d9b5ff','#9eeaff'];
+ const colors=palette[Math.floor(Math.random()*palette.length)];
+ let flash=document.createElement('i');flash.className='burst';flash.style.left=x+'px';flash.style.top=y+'px';flash.style.setProperty('--c',colors);layer.append(flash);setTimeout(()=>flash.remove(),800);
+ const total=58+Math.floor(Math.random()*24);
+ for(let i=0;i<total;i++){
+  const angle=(Math.PI*2*i/total)+(Math.random()-.5)*.13;
+  const speed=95+Math.random()*190;
+  const p=document.createElement('i');p.className='spark-particle'+(Math.random()>.42?' streak':'');
+  p.style.setProperty('--x',x+'px');p.style.setProperty('--y',y+'px');
+  p.style.setProperty('--tx',(Math.cos(angle)*speed)+'px');p.style.setProperty('--ty',(Math.sin(angle)*speed)+'px');
+  p.style.setProperty('--c',palette[Math.floor(Math.random()*palette.length)]);
+  p.style.setProperty('--size',(3+Math.random()*5)+'px');
+  p.style.setProperty('--life',(1.25+Math.random()*1.1)+'s');
+  layer.append(p);setTimeout(()=>p.remove(),2500);
+ }
+ // A second, smaller glitter ring makes the burst feel fuller and brighter.
+ for(let i=0;i<24;i++){
+  const angle=Math.random()*Math.PI*2, speed=45+Math.random()*100;
+  const p=document.createElement('i');p.className='spark-particle';
+  p.style.setProperty('--x',x+'px');p.style.setProperty('--y',y+'px');
+  p.style.setProperty('--tx',(Math.cos(angle)*speed)+'px');p.style.setProperty('--ty',(Math.sin(angle)*speed)+'px');
+  p.style.setProperty('--c','#fff8d8');p.style.setProperty('--size',(2+Math.random()*3)+'px');p.style.setProperty('--life',(1.4+Math.random())+'s');
+  layer.append(p);setTimeout(()=>p.remove(),2500);
+ }
+}
+function rocket(x){
+ let r=document.createElement('span');r.className='rocket';r.style.left=x+'vw';
+ const dx=Math.random()*150-75, dy=-(48+Math.random()*38);
+ r.style.setProperty('--dx',dx+'px');r.style.setProperty('--dy',dy+'vh');
+ r.style.setProperty('--dur',(1.9+Math.random()*1.1)+'s');
+ r.style.setProperty('--tilt',(Math.random()*16-8)+'deg');
+ layer.append(r);
+ const duration=parseFloat(r.style.getPropertyValue('--dur'))*1000;
+ setTimeout(()=>{const px=(x/100)*W+dx, py=(100+dy)*H/100;explode(px,py);r.remove()},duration*.78);
+}
+function launchRockets(count=14){for(let i=0;i<count;i++)setTimeout(()=>rocket(8+Math.random()*84),i*180)}
+function lanterns(count=12){for(let i=0;i<count;i++){let l=document.createElement('i');l.className='lantern';l.style.left=(Math.random()*95)+'vw';l.style.setProperty('--dx',(Math.random()*130-65)+'px');l.style.setProperty('--dur',(9+Math.random()*8)+'s');l.style.transform='scale('+(0.65+Math.random()*.65)+')';layer.append(l);setTimeout(()=>l.remove(),18000)}}
+function cheersAndLanterns(){let c=document.createElement('div');c.className='cheers';c.textContent='🥂';document.body.append(c);setTimeout(()=>c.remove(),1900);lanterns(10);launchRockets(8)}
+function grandFinale(){celebrate();cheersAndLanterns();setTimeout(()=>launchRockets(26),500);setTimeout(()=>lanterns(18),1000);document.querySelector('#ending h2').textContent='May every beautiful wish find its way to you. ♡'}
+// A few visible fireworks greet her when the page opens; occasional bursts keep the sky alive.
+setTimeout(()=>launchRockets(5),900);
+setInterval(()=>{if(document.visibilityState==='visible')launchRockets(2+Math.floor(Math.random()*2))},8500);
+</script></body></html>
